@@ -45,6 +45,7 @@ Also forwarded to env_combo_MBRO.py which takes care of logging and forwarding t
 **PM sensor**
 
 this is now hot-pluggable 
+
 **Powerbank**
 seems totally good for a whole day of operation after a week of working with it 
 
